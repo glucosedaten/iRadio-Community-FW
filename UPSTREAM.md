@@ -15,7 +15,7 @@ The upstream repository is retained as a separate, pinned source tree so its aut
 Clone this repository with the upstream source included:
 
 ```sh
-git clone --recurse-submodules https://github.com/glucosedaten/iRadio-Community-FW.git
+git clone --branch development --recurse-submodules https://github.com/glucosedaten/iRadio-Community-FW.git
 ```
 
 If the repository was cloned without submodules:
