@@ -1,0 +1,4 @@
+[submodule "upstream/RT880-UV98-Rust-Firmware"]
+	path = upstream/RT880-UV98-Rust-Firmware
+	url = https://github.com/YaziAranea/RT880-UV98-Rust-Firmware.git
+	branch = main
