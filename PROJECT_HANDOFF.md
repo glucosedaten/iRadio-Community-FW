@@ -16,7 +16,7 @@ Vom Typenschild des Nutzers abgelesen:
 
 - Hersteller/Marke: iRadio
 - Modell: UV-98 Plus
-- Seriennummer: `25UV98P01717`
+- Seriennummer: `…01717`
 - Ausgangsleistung laut Typenschild: 10 W
 - Versorgung laut Typenschild: 7,4 V
 
@@ -126,4 +126,4 @@ Keine Annahme, dass ein NOR-Backup automatisch MCU-Firmware, Bootloader oder sä
 - `.gitmodules` – Submoduldefinition.
 
 ---
-**Kurzstatus:** iRadio UV-98 Plus, S/N 25UV98P01717, NicFW latest installiert. Rust-Upstream R59.2 ist als Submodul gepinnt. Hardware-Kompatibilität noch nicht nachgewiesen. Projekt bewusst pausiert; zunächst wird JS8Call weiterbearbeitet.
+**Kurzstatus:** iRadio UV-98 Plus, S/N …01717, NicFW latest installiert. Rust-Upstream R59.2 ist als Submodul gepinnt. Hardware-Kompatibilität noch nicht nachgewiesen. Projekt bewusst pausiert; zunächst wird JS8Call weiterbearbeitet.
