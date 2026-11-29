@@ -14,7 +14,7 @@ Das Rust-Projekt [RT880-UV98-Rust-Firmware](https://github.com/YaziAranea/RT880-
 Repository mit Quellcode auschecken:
 
 ```sh
-git clone --recurse-submodules https://github.com/glucosedaten/iRadio-Community-FW.git
+git clone --branch development --recurse-submodules https://github.com/glucosedaten/iRadio-Community-FW.git
 ```
 
 Details zu Herkunft, Lizenz, Hardwareprüfung und Sicherheitsanforderungen stehen in [UPSTREAM.md](UPSTREAM.md).
